@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send a project discovery request to Caviro. Fill out our consultation form to get a technical audit and custom quote for your startup.">
+  <title>Request Project Consultation | Caviro Studio</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <div class="bg-ambient-layer">
+    <div class="bg-grid"></div>
+    <div class="bg-glow-orb bg-glow-orb-1"></div>
+    <div class="bg-glow-orb bg-glow-orb-2"></div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="header-nav" id="header">
+    <a href="index.html" class="logo-container">
+      <span class="logo-line logo-line-left"></span>
+      CAVIR<span class="logo-o-wrapper">O<span class="logo-line logo-line-right"></span></span>
+    </a>
+    
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="request.html" class="nav-link active">Request Project</a>
+      <a href="work.html" class="nav-link">Work</a>
+      <a href="process.html" class="nav-link">Process</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div style="display: flex; align-items: center; gap: 20px;">
+      <a href="request.html" class="btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">
+        Get Free Quote
+      </a>
+      <div class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- INQUIRY FORM SECTION -->
+  <section id="inquiry" style="padding-top: 130px; padding-bottom: 80px;">
+    <div class="reveal-on-scroll" style="max-width: 800px; margin-bottom: 50px;">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Direct Scoping Pipeline
+      </div>
+      <h1 class="hero-title" style="font-size: clamp(2.2rem, 5vw, 3.2rem); margin-bottom: 15px;">
+        Request a <span>Consultation</span>
+      </h1>
+      <p class="hero-desc" style="max-width: 700px; margin-left: 0;">
+        Share your project specifications, timeline requests, and budget expectations. Our engineering architects will review your parameters and provide a comprehensive proposal.
+      </p>
+    </div>
+
+    <div class="inquiry-layout reveal-on-scroll" style="transition-delay: 0.1s;">
+      <!-- Trust Assurances Left Column -->
+      <div class="inquiry-pitch">
+        <div style="margin-bottom: 15px;">
+          <h2 style="font-family:var(--font-heading); font-size:1.6rem; font-weight:800; color:var(--text-primary); margin-bottom:8px;">
+            Partner Assurances
+          </h2>
+          <p style="color:var(--text-secondary); font-size:0.92rem; line-height:1.5;">
+            We maintain strict corporate standards to safeguard your intellectual property and guarantee technical delivery.
+          </p>
+        </div>
+
+        <!-- Trust Item 1 -->
+        <div class="pitch-item">
+          <div class="pitch-icon-box">
+            <svg class="pitch-icon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          </div>
+          <div class="pitch-text">
+            <h4>NDA IP Protection</h4>
+            <p>We sign a comprehensive NDA before discussing project particulars, ensuring all designs and source code IPs remain fully yours.</p>
+          </div>
+        </div>
+
+        <!-- Trust Item 2 -->
+        <div class="pitch-item">
+          <div class="pitch-icon-box" style="color:var(--color-primary); background:rgba(79,70,229,0.06);">
+            <svg class="pitch-icon" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+          </div>
+          <div class="pitch-text">
+            <h4>Agile Software Development</h4>
+            <p>Our project sprints focus on delivering early value through robust MVPs, allowing you to test products and scale fast.</p>
+          </div>
+        </div>
+
+        <!-- Trust Item 3 -->
+        <div class="pitch-item">
+          <div class="pitch-icon-box" style="color:var(--color-secondary); background:rgba(14,165,233,0.08);">
+            <svg class="pitch-icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <div class="pitch-text">
+            <h4>Handpicked Engineering Experts</h4>
+            <p>Your portal will be engineered by senior specialists skilled in modern responsive web modules and mobile architectures.</p>
+          </div>
+        </div>
+
+        <!-- Trust Item 4 -->
+        <div class="pitch-item">
+          <div class="pitch-icon-box" style="color:#f59e0b; background:rgba(245,158,11,0.08);">
+            <svg class="pitch-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div class="pitch-text">
+            <h4>Product Maintenance SLA</h4>
+            <p>We continuously optimize, monitor, and scale products post-deployment to ensure your platform remains ahead of trends.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Discovery Form Right Column -->
+      <div class="inquiry-form-card glass-panel" id="form-container">
+        <h3 class="inquiry-form-title">Request a Free Consultation</h3>
+        
+        <form id="project-request-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="req-name" class="form-label">Name *</label>
+              <input type="text" id="req-name" class="form-input" placeholder="Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="req-email" class="form-label">Email Address *</label>
+              <input type="email" id="req-email" class="form-input" placeholder="jane@company.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="req-phone" class="form-label">Phone Number</label>
+              <input type="tel" id="req-phone" class="form-input" placeholder="+1 (555) 000-0000">
+            </div>
+            <div class="form-group">
+              <label for="req-company" class="form-label">Company Name</label>
+              <input type="text" id="req-company" class="form-input" placeholder="Acme Corp">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="req-category" class="form-label">Project Category *</label>
+              <select id="req-category" class="form-select" required>
+                <option value="" disabled selected>Select a category</option>
+                <option value="web-app">Web Application</option>
+                <option value="mobile-app">Mobile Application (Flutter)</option>
+                <option value="headless-store">Headless E-Commerce</option>
+                <option value="ui-ux">UI/UX Design System</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="req-budget" class="form-label">Budget Tier *</label>
+              <select id="req-budget" class="form-select" required>
+                <option value="" disabled selected>Select budget range</option>
+                <option value="under-50k">Under ₹50,000</option>
+                <option value="50k-1.5l">₹50,000 - ₹1,50,000</option>
+                <option value="1.5l-3l">₹1,50,000 - ₹3,00,000</option>
+                <option value="3l-5l">₹3,00,000 - ₹5,00,000</option>
+                <option value="5l-plus">₹5,00,000+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 25px;">
+            <label for="req-description" class="form-label">Project Specifications & Parameters *</label>
+            <textarea id="req-description" class="form-textarea" rows="4" placeholder="Briefly describe your requirements, desired timelines, or integrations..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 14px;">
+            Submit Request
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+
+        <!-- Form Success State Screen -->
+        <div id="form-success-screen" class="inquiry-success-message" style="display: none;">
+          <div class="success-icon-box">
+            <svg class="success-icon" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h3 class="inquiry-form-title" style="margin-bottom: 8px;">Request Transmitted!</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px; max-width: 460px; margin-left: auto; margin-right: auto;">
+            Thank you. Your request details have been securely received under NDA guidelines. Our product architecture team will review your specifications and reach out within 12 hours.
+          </p>
+          <button id="btn-form-restart" class="btn-secondary" style="padding: 10px 20px;">
+            Submit Another Inquiry
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-container">
+          <span class="logo-line logo-line-left"></span>
+          CAVIR<span class="logo-o-wrapper">O<span class="logo-line logo-line-right"></span></span>
+        </a>
+        <p>Designing and engineering web platforms and mobile apps built to perform, scale, and capture attention.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Our Work</a></li>
+          <li><a href="process.html">Process</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="services.html">Web App Engineering</a></li>
+          <li><a href="services.html">Mobile App Dev</a></li>
+          <li><a href="services.html">E-Commerce</a></li>
+          <li><a href="services.html">UI/UX Systems</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:cavirowebsites@gmail.com" style="word-break: break-all;">cavirowebsites@gmail.com</a></li>
+          <li><a href="tel:+919744456949">+91 97444 56949</a></li>
+          <li><a href="tel:+917012535037">+91 70125 35037</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Caviro Studio. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Github link">
+          <svg class="social-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="#" aria-label="Twitter link">
+          <svg class="social-icon" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn link">
+          <svg class="social-icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
